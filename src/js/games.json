@@ -1,0 +1,22 @@
+{
+  "games": [
+    {
+      "title": "Stardew Valley",
+      "description": "Stardew Valley es un juego de rol de simulación agrícola.",
+      "image": "a",
+      "link": "https://www.stardewvalley.net/"
+    },
+    {
+      "title": "Minecraft",
+      "description": "Minecraft es un juego de construcción de mundo abierto.",
+      "image": "a",
+      "link": "https://www.minecraft.net/es-es"
+    },
+    {
+      "title": "Hollow Knight",
+      "description": "Hollow Knight es un videojuego de aventura, estilo metroidvania.",
+      "image": "a",
+      "link": "https://www.hollowknight.com/"
+    }
+  ]
+}
