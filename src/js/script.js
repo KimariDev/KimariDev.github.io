@@ -29,8 +29,6 @@ function createGameCard(game) {
             </div>    
             <!-- Título -->
             <h2>${game.title}</h2>
-
-        <!-- Botón para ver el juego -->
         </a>
     `;
 
