@@ -13,19 +13,16 @@ document.addEventListener('DOMContentLoaded', function() {
 function createGameCard(game) {
     // Crear un nuevo div para la tarjeta del juego
     const card = document.createElement('div');
-    // Clases de estilo para el fondo, padding, esquinas redondeadas, sombra y efecto hover
-    card.className = "bg-gray-800 p-6 rounded-lg shadow-xl transform transition-transform duration-300 hover:scale-[1.03]";
 
     card.innerHTML = `
         <a href="${game.link}" target="_blank" >
             <div class="card-image-wrapper">
                 <img src="${game.image}" alt="Imagen para ${game.title}" 
                     onerror="this.onerror=null;this.src='resources/placeholder.webp';">
-            
                 <p class="game-description-overlay">${game.description}</p>
             </div>    
             <!-- Título -->
-            <h2>${game.title}</h2>
+            <h3>${game.title}</h3>
         </a>
     `;
 

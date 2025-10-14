@@ -1,36 +1,94 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name= "description" content="">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>KimariDev - Homepage</title>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="description" content="" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>KimariDev</title>
     <script src="src/js/script.js"></script>
-    <link href="src/css/styles.css" rel="stylesheet">
+    <link href="src/css/styles.css" rel="stylesheet" />
+    <link rel="shortcut icon" href="resources/icon.ico" type="image/x-icon" />
 </head>
 <body>
     <header>
+        <img src="resources/logo.png" alt="KimariDev Logo" />
         <h1>KimariDev</h1>
+
+        <!-- Navigation Menu -->
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#videogames">Videogames</a></li>
+                <li><a href="#about-contact">About & Contact</a></li>
+            </ul>
+        </nav>
     </header>
+
     <main>
-        <section>
+        <section id="videogames">
             <h2>Videogames</h2>
-            <div id="game-list">
-            </div>
+            <div id="game-list"></div>
         </section>
-        <section>
-            <h2>TTRPG Content</h2>
-            <div></div>
-        </section>
-        <section>
-            <h2>About Me</h2>
-            <div></div>
-        </section>
+
+        <!-- About Me and Contact side-by-side -->
+        <div id="about-contact" class="about-me-contact-container">
+            <section class="about-me">
+                <h2>About me</h2>
+                <p class="about-me-description">
+                    Hi, I guess it's time to introduce myself. I'm Kimari, not my actual name but I like it better. 
+                    Anyway, I'm a video game programmer
+                    who started learning Unity before even thinking about going to university so I just watched some
+                    videos and got myself into a GameJam, as having a deadline finally forced me to finish a project
+                    all the way through. After that, I ended up going to UDIT (previously known as ESNE), a university here
+                    in Spain, where I live, and I started to learn a lot more about every part of making games, improving
+                    my coding skills and learning some design and artistic skills along the way. My dream is to eventually
+                    have my own little company where we could make small indie projects with interesting mechanics, but before
+                    that, I'll have to learn how other companies do it first before venturing into the entrepreneurial world.
+                </p>
+                <div class="icons">
+                    <a href="https://www.linkedin.com/in/daniel-fern%C3%A1ndez-l%C3%B3pez-1a3b1b28b/" target="_blank" rel="external">
+                        <i class="fi fi-brands-linkedin"></i>
+                    </a>
+                    <a href="media/documents/CV.pdf" target="_blank" rel="documents">
+                        <i class="fi fi-sr-document"></i>
+                    </a>
+                </div>
+            </section>
+
+            <section class="contact-me">
+                <div class="form-container">
+                    <form
+                        id="form"
+                        class="form"
+                        target="hidden_iframe"
+                        enctype="text/plain"
+                        action="https://docs.google.com/forms/d/e/1FAIpQLSdZoflPBGG7vNsySkzvLJbQc1P3s46xfnqTyoT-lAMi7qklfg/formResponse?usp=sf_link">
+                        <h2>Contact me</h2>
+                        <input placeholder="Name" type="text" class="input" name="entry.1506950163" id="entry.1506950163" required />
+                        <input placeholder="Email" type="email" class="input" name="entry.221223143" id="entry.221223143" required />
+                        <textarea
+                            placeholder="I'm all ears"
+                            rows="10"
+                            cols="30"
+                            id="entry.504919297"
+                            name="entry.504919297"
+                            class="textarea"
+                            required></textarea>
+                        <div class="button-container">
+                            <button class="send-button" onclick="SubmitForm();">Send</button>
+                            <div class="reset-button-container">
+                                <button id="reset-btn" class="reset-button" type="reset">Reset</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </section>
+        </div>
     </main>
 
     <footer class="text-center text-gray-500 py-4 mt-8">
-        &copy; 2024 KimariDev. All rights reserved.
+        &copy;2025 KimariDev. All rights reserved.
+        <p>Co-developed with <a href="https://github.com/darkhuo10" target="_blank">Dark (darkhuo10)</a>.</p>
     </footer>
 </body>
 </html>
