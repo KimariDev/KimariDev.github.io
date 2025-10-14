@@ -54,3 +54,10 @@ function fetch_data(gameListContainer){
             gameListContainer.innerHTML = '<p class="text-red-500 text-center text-lg">No se pudieron cargar los juegos. Por favor, inténtalo de nuevo más tarde.</p>';
         });
 }
+
+function SubmitForm(){
+  var form = document.getElementById("form");
+  form.submit();
+  window.alert("Your message has been sent successfully :)");
+  form.reset();
+}
