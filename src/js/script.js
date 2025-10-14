@@ -1,10 +1,7 @@
 // Obtener el contenedor donde se añadirán los juegos
 
-// ✅ 1. Usamos DOMContentLoaded, que es más rápido que 'load', y aseguramos que el DOM esté listo.
-// Todo el código que necesita el DOM debe estar dentro de este listener.
 document.addEventListener('DOMContentLoaded', function() {
     
-    // ✅ 2. Definimos la variable gameListContainer AHORA que el DOM está listo.
     const gameListContainer = document.getElementById('game-list');
     
     // Llamamos a la función para empezar a cargar los datos.
