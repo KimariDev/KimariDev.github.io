@@ -2,68 +2,68 @@
   "games": [
     {
       "title": "Demon Summoner",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "Search for up to 6 tarot cards and use 5 of them to summon one of the possible 6 demons that await your call.",
+      "image": "https://img.itch.zone/aW1nLzIxMDMzMTE1LmpwZw==/315x250%23c/ltykZQ.jpg",
       "link": "https://kimaridev.itch.io/demon-summoner"
     },
     {
       "title": "Rocket Jumper",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "Inspired by getting over it and jumpking... yes, we hate humanity. Good luck.",
+      "image": "https://img.itch.zone/aW1nLzE4NDYxMzM2LnBuZw==/315x250%23c/J8TNIP.png",
       "link": "https://kimaridev.itch.io/rocket-jumper"
     },    
     {
       "title": "Karen Slayer 2",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "Tired of the Karen epidemic, one brave hero has stood for us all, he's known as: Karen Slayer.",
+      "image": "https://img.itch.zone/aW1nLzE2MzkxNTk3LnBuZw==/315x250%23c/ENmz3u.png",
       "link": "https://kimaridev.itch.io/karen-slayer-2"
     },
     {
       "title": "Monkey Hell",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "This is a simple bullet hell BTD6 fan game I made using ct.js just to try it out.",
+      "image": "https://img.itch.zone/aW1nLzE2MTk2Nzk0LnBuZw==/315x250%23c/78lGC5.png",
       "link": "https://kimaridev.itch.io/monkey-hell"
     },
     {
       "title": "Nulls: Behind the Utopia",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "You're a null, you don't exist and you're tasked with defending our utopia from threats that wouldn't have ever existed, if you do your job.",
+      "image": "https://img.itch.zone/aW1nLzE2MTQ0ODEwLmpwZw==/315x250%23c/A4pxSC.jpg",
       "link": "https://indieorphans.itch.io/nulls-behind-the-utopia"
     },
     {
       "title": "Skating Hazard",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "You know how there's so much people in the center of Madrid, right? Well, try and skate in there. Have fun.",
+      "image": "https://img.itch.zone/aW1nLzcyNzIxNTcucG5n/315x250%23c/Z6FpcJ.png",
       "link": "https://kimaridev.itch.io/skating-hazard"
     },
     {
       "title": "The good buisness model",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "You're the CEO of an electric companyand your job is to make the correct decisions. Cards, some humor and references come together in a small game that I hope you like.",
+      "image": "https://img.itch.zone/aW1nLzU3Njg2NDkucG5n/315x250%23c/LB2R8B.png",
       "link": "https://kimaridev.itch.io/the-good-buisness-model"
     },
     {
       "title": "History learning tool (2020 the game)",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "This little simulation will teach you about the major problems we had encountered in 2020 in a fun way.",
+      "image": "https://img.itch.zone/aW1nLzQ2ODY2MjAuanBn/315x250%23c/5wk3sd.jpg",
       "link": "http://kimaridev.itch.io/history-learning-tool-2020-the-game"
     },
     {
       "title": "End the loop",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "Play the same level 3 times, each of them with a different character with its own unique ability.",
+      "image": "https://img.itch.zone/aW1nLzg2MzM3OTkucG5n/315x250%23c/iu3iUi.png",
       "link": "https://danialex-studios.itch.io/end-the-loop"
     },
     {
       "title": "Geometry Wars",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "What if we added randomness to a tower defense? What could possibly go wrong?",
+      "image": "https://img.itch.zone/aW1nLzQ0NTM4NTMucG5n/315x250%23c/%2FIDNn2.png",
       "link": "https://kimaridev.itch.io/geometry-wars"
     },
     {
       "title": "Karen Slayer",
-      "description": "Lorem ipsum dolor sit amet consectetur adipisicing elit. At explicabo, pariatur labore itaque, qui nostrum neque rerum debitis quis natus impedit, praesentium magni! Possimus aspernatur nobis dignissimos nihil veritatis. Soluta.",
-      "image": "",
+      "description": "n a world of Karens, yes, there's also Kevins, we don't discriminate here, managers are losing both their power and their hope. Is there someone who can stop the unrelenting tide of complaint letters? Our interns speak of an individual, more of a living legend than a common person, that reached the limits of their stress and broke through... He is Karen Slayer, previously known as Jeff from IT... These are his misadventures.",
+      "image": "https://img.itch.zone/aW1nLzExNDYyNTEzLnBuZw==/315x250%23c/l6JjZv.png",
       "link": "https://juanadarco.itch.io/karen-slayer"
     }
   ]
